@@ -82,6 +82,12 @@ knitr::kable(results_with_ids)
 | WS123456_12345678a_results.csv | 12345678 | a | WS123456 | 12345678a | 12345678a_WS123456 | Variant detected |
 | WS123456_23456789_results.csv | 23456789 |  | WS123456 | 23456789 | 23456789_WS123456 | Variant not detected |
 
+## AI Usage
+
+I have used Microsoft Copilot and Claude Code to write unit tests and
+function documentation. I remain responsible for all code within this
+package.
+
 ## Information Governance
 
 **No patient identifiable information should be included in this
