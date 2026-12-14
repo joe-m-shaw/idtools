@@ -86,6 +86,12 @@ knitr::kable(results_with_ids)
 
 ```
 
+## AI Usage 
+
+I have used Microsoft Copilot and Claude Code to write unit tests and function
+documentation.
+I remain responsible for all code within this package.
+
 ## Information Governance
 
 **No patient identifiable information should be included in this
